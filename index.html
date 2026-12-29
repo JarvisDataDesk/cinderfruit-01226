@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Cinderfruit · 01226 评审手册</title>
+<style>
+:root{color-scheme:dark;--bg:#09172d;--main:#fff3d9;--mint:#83f0da;--orange:#ffab52;--line:#2e425c;--soft:#bccfe1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--main);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main,header,footer{width:min(1180px,91%);margin:auto}
+header,footer,.meter,.row,.tabs,.head,.links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer,.meter,.head{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+small,.tag,.id{font:bold 13px/1.4 "Courier New",monospace;letter-spacing:.1em;color:var(--mint)}
+h1,h2,p,figure{margin:0}h1{font:900 clamp(3rem,5vw,4.8rem)/1 Arial,sans-serif;letter-spacing:-.061em;margin:13px 0 20px}h1 span{color:var(--orange)}
+h2{font-size:clamp(24px,2.3vw,31px);letter-spacing:-.02em}
+p,figcaption,footer{color:var(--soft)}.kicker{margin-top:24px}
+a{color:var(--mint);text-underline-offset:4px}button,.btn{border:1px solid #48617a;border-radius:9px;color:var(--main);background:#11243e;padding:10px 15px;cursor:pointer;text-decoration:none;font:inherit;line-height:1.55;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{border-color:var(--mint)}button:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.primary,button[aria-pressed="true"]{background:var(--mint);color:#082033;border-color:var(--mint);font-weight:700}
+.hero{display:grid;grid-template-columns: .83fr 1.17fr;align-items:center;gap:4%;padding:45px 0}
+.hero a.cover{display:block;overflow:hidden;border-radius:16px;border:1px solid #354d6a}
+img{width:100%;display:block}strong{color:var(--main)}.row{margin-top:24px}
+.links{gap:10px 22px;margin:14px 0}.links a{white-space:nowrap}.head{margin-bottom:18px}
+section{border-top:1px solid var(--line);padding:29px 0}.shelf{display:grid;grid-template-columns:1fr 1fr;gap:6%}
+.proofs{display:grid;grid-template-columns:1fr 1fr .285fr;gap:15px;margin:22px 0 7px}.proofs img{border-radius:10px;background:#14233b}
+figcaption{font-size:14px;margin-top:8px}code{font-family:Consolas,monospace;color:var(--orange);overflow-wrap:anywhere}
+.meter{padding:12px 0 15px;gap:10px}.tabs{gap:8px}.tabs button{font-size:14px}
+progress{width:100%;accent-color:var(--mint);height:10px;display:block;margin-bottom:10px}
+article{display:grid;grid-template-columns:96px 1fr 119px;align-items:center;gap:22px;border-bottom:1px solid var(--line);padding:19px 0}
+[hidden]{display:none!important}.id span{color:#a9bfd4;letter-spacing:0;display:block;font:14px/1.5 system-ui,sans-serif;margin-top:4px}
+.test{font-weight:600;margin-bottom:4px}.steps{font-size:14px;color:var(--soft)}.evidence{padding-left:6px;font-size:14px}
+.opts{display:flex;gap:7px}.opts button{min-width:51px;font-size:15px}.opts .no[aria-pressed=true]{background:#ffc0ae;border-color:#ffc0ae;color:#471b1e}
+#counts{font-weight:bold;white-space:normal}.hint{font-size:14px;margin-top:6px}
+footer{padding:24px 0 44px;border-top:1px solid var(--line);font-size:13px}.mobilelink{display:none}
+@media(max-width:840px){.hero,.shelf{grid-template-columns:auto;gap:23px}.hero{padding:28px 0}.proofs{grid-template-columns:1fr 1fr}.phone{display:none}.mobilelink{display:inline}article{grid-template-columns:70px 1fr;gap:10px 14px}.opts{grid-column:2}.steps,.test{line-height:1.6}.links{gap:9px 14px}.hero a.cover{max-width:600px}}
+@media(max-width:530px){header{padding:14px 0}body{font-size:15px}.hero{gap:20px}.proofs{grid-template-columns:1fr}.shelf{gap:23px}.head{gap:10px}article{display:grid;grid-template-columns:1fr 120px}.detail{grid-column:1/-1;grid-row:2}.opts{grid-column:2;grid-row:1}.id span{display:inline;margin-left:10px}.evidence{display:inline-block}.row{gap:10px}.tabs button{padding:9px 11px}}
+@media print{body{color:#111;background:white}header,article,figure{break-inside:avoid}p,.id,.tag,figcaption,.steps,a,.id span,footer,strong{color:#142846}.tabs,.head button,progress,.row{display:none}button{color:#222;background:white}.opts button[aria-pressed=false]{opacity:.25}}
+</style></head>
+<body>
+<header><strong>Jarvis Data Desk</strong><span class="tag">B1 / WEB GAME / 01226</span></header>
+<main>
+<div class="hero">
+<div><small>ORBIT PATROL &nbsp; / &nbsp; 1.0</small>
+<h1>Cinder<span>fruit.</span></h1>
+<p>太空射击 · 中等难度 · 单人网页游戏</p>
+<p class="kicker">守住一颗柑橘星球。第二波出现紫晶时，普通射击能多拿碎片分，脉冲却能把危险一次清除。</p>
+<div class="row"><a class="btn primary" href="reference/cinderfruit.html" target="_blank" rel="noopener">开始试玩 ↗</a><a class="btn" href="#review">逐项验收 ↓</a></div>
+</div>
+<a class="cover" href="reference/cinderfruit.html" target="_blank" rel="noopener"><img src="evidence/desktop-title.jpg" width="1240" height="764" style="height:auto" alt="打开 Cinderfruit 试玩页面"></a>
+</div>
+<section class="shelf">
+<div><h2>出题材料</h2><p>发给答题方时，只取 brief.md 和 inputs 目录。</p>
+<nav class="links"><a href="brief.md">委托及两轮调整</a><a href="inputs/flight-sheet.svg">矢量构图</a><a href="inputs/arrivals.csv" download>刷新表 ↓</a><a href="inputs/spec.md">交互与计分</a></nav>
+</div>
+<div><h2>参考答案</h2><p>从 reference 目录运行 <code>node replay.mjs</code> 可复核两条输入路线。</p>
+<nav class="links"><a href="README.md">构建说明</a><a href="evidence/tests.txt">14 项测试</a><a href="evidence/replay.json">逻辑回放</a><a href="RIGHTS.md">来源与许可</a></nav>
+</div>
+</section>
+<section>
+<div class="head"><h2>实测画面</h2><a href="evidence/ui-replay.json">查看 8 个界面检查点 ↗</a></div>
+<p>静置到第 637 步失守。采用固定瞄准策略，在第 3148 步清除全部 61 个目标，4 盾完整。</p>
+<div class="proofs">
+<figure><a href="evidence/desktop-pulse.jpg"><img alt="运行中的脉冲冲击环" src="evidence/desktop-pulse.jpg"></a><figcaption>一次脉冲 · 使用后锁定至下波</figcaption></figure>
+<figure><a href="evidence/desktop-win.jpg"><img alt="18000 分通关" src="evidence/desktop-win.jpg"></a><figcaption>不使用脉冲 · 18000 分通关</figcaption></figure>
+<figure class="phone"><a href="evidence/phone-patrol.jpg"><img alt="竖屏游戏区" src="evidence/phone-patrol.jpg"></a><figcaption>390 × 844</figcaption></figure>
+</div>
+<nav class="links"><a href="evidence/desktop-patrol.jpg">桌面巡航</a><a class="mobilelink" href="evidence/phone-patrol.jpg">触屏巡航</a><a href="evidence/phone-title.jpg">竖屏开场</a><a href="evidence/phone-loss.jpg">失败重开</a><a href="evidence/browser.json">视口数据</a><a href="evidence/controls.json">控制与存储</a></nav>
+</section>
+<section id="review">
+<div class="head"><h2>验收记录</h2><a href="rubric.csv" download>下载判据 CSV ↓</a></div>
+<p>满足该项的全部判据才选“是”。再次点击可取消。关闭前导出记录，选择只保留在当前页面。</p>
+<div class="meter"><div class="tabs" role="group" aria-label="筛选验收项">
+<button type="button" aria-pressed="true" data-group="全部">全部</button><button type="button" aria-pressed="false" data-group="视觉">视觉</button><button type="button" aria-pressed="false" data-group="功能">功能</button><button type="button" aria-pressed="false" data-group="定量">定量</button><button type="button" aria-pressed="false" data-group="待核">待核</button></div>
+<div id="counts" aria-live="polite"></div></div>
+<progress id="meter" value="0" max="26" aria-label="已检查条数"></progress>
+<div id="checks"><article id="V01" data-cat="视觉"><div class="id">V01<span>视觉 · R1</span></div><div class="detail"><div class="test">左侧完整显示标题、说明和 Start patrol，右侧可辨认橙色行星及外向飞船。</div><div class="steps">1240&#215;764 载入标题页 → 检查画面左右布局 <a class="evidence" href="evidence/desktop-title.jpg">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="V01"><button aria-label="V01 是" aria-pressed="false">是</button><button aria-label="V01 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="V02" data-cat="视觉"><div class="id">V02<span>视觉 · R1 R7</span></div><div class="detail"><div class="test">上方显示飞船和行星，下方标题与开始按钮无遮挡，无需滚动。</div><div class="steps">390&#215;844 竖屏载入 → 检查画面上下布局 <a class="evidence" href="evidence/phone-title.jpg">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="V02"><button aria-label="V02 是" aria-pressed="false">是</button><button aria-label="V02 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="V03" data-cat="视觉"><div class="id">V03<span>视觉 · R1 R7</span></div><div class="detail"><div class="test">完整圆轨位于可视区，轨道顶部低于状态栏底边，底部高于操作区顶边。</div><div class="steps">1240&#215;764 开局 → 检查最外侧刻度与控件边缘 <a class="evidence" href="evidence/desktop-patrol.jpg">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="V03"><button aria-label="V03 是" aria-pressed="false">是</button><button aria-label="V03 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="V04" data-cat="视觉"><div class="id">V04<span>视觉 · R1 R7</span></div><div class="detail"><div class="test">圆轨左右均不裁切，按钮高度至少 44 CSS px，护盾与分数不重叠。</div><div class="steps">390&#215;844 开局 → 核对护盾、分数、波次、轨道和底部脉冲 <a class="evidence" href="evidence/phone-patrol.jpg">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="V04"><button aria-label="V04 是" aria-pressed="false">是</button><button aria-label="V04 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="V05" data-cat="视觉"><div class="id">V05<span>视觉 · R2 R3</span></div><div class="detail"><div class="test">出现弧形预警，装甲有蓝色环线，褐岩无装甲环，虚线从飞船向轨道外延伸。</div><div class="steps">首波开始，暂不开火 → 观察出生预警和目标外观 <a class="evidence" href="reference/art.mjs">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="V05"><button aria-label="V05 是" aria-pressed="false">是</button><button aria-label="V05 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="V06" data-cat="视觉"><div class="id">V06<span>视觉 · R5 R6</span></div><div class="detail"><div class="test">圆心向外出现独立的青色扩散环，按钮进入禁用状态并显示 Recharging。</div><div class="steps">波内尚有充能 → 触发一次脉冲 <a class="evidence" href="evidence/desktop-pulse.jpg">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="V06"><button aria-label="V06 是" aria-pressed="false">是</button><button aria-label="V06 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F01" data-cat="功能"><div class="id">F01<span>功能 · R1 R8</span></div><div class="detail"><div class="test">能读到瞄准、开火和三种母体规则。游戏中打开时暂停，关闭说明后可恢复。</div><div class="steps">标题页及运行中各一次 → 打开问号，读完后关闭 <a class="evidence" href="reference/input.mjs">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F01"><button aria-label="F01 是" aria-pressed="false">是</button><button aria-label="F01 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F02" data-cat="功能"><div class="id">F02<span>功能 · R2</span></div><div class="detail"><div class="test">首枚褐岩被击碎且得 100 分。松开后不再生成新子弹。</div><div class="steps">新局，首个目标进入 → 鼠标朝正上方按住，再松开 <a class="evidence" href="evidence/browser.json">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F02"><button aria-label="F02 是" aria-pressed="false">是</button><button aria-label="F02 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F03" data-cat="功能"><div class="id">F03<span>功能 · R2</span></div><div class="detail"><div class="test">沿最短角差越界，不绕行一周。按转向键时优先执行键盘转向。</div><div class="steps">飞船接近正 π，目标在负 π 一侧 → 跨角界转向，另测按键优先 <a class="evidence" href="evidence/tests.txt">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F03"><button aria-label="F03 是" aria-pressed="false">是</button><button aria-label="F03 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F04" data-cat="功能"><div class="id">F04<span>功能 · R7</span></div><div class="detail"><div class="test">无需鼠标即可得分，飞船跟随转向，松手结束连发，页面不滚动。</div><div class="steps">390&#215;844 竖屏开局 → 向上按住拖动命中首个目标，再向右拖动并松开 <a class="evidence" href="evidence/browser.json">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F04"><button aria-label="F04 是" aria-pressed="false">是</button><button aria-label="F04 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F05" data-cat="功能"><div class="id">F05<span>功能 · R3</span></div><div class="detail"><div class="test">第一发只损失 1 点生命，仍为零分。第二发移除目标且只记一次 175 分。</div><div class="steps">单个满血钢岩，初始零分 → 先后打中两次 <a class="evidence" href="reference/acceptance.test.mjs">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F05"><button aria-label="F05 是" aria-pressed="false">是</button><button aria-label="F05 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F06" data-cat="功能"><div class="id">F06<span>功能 · R5</span></div><div class="detail"><div class="test">紫晶只计一次 125 分，生成且仅生成两个方向相反的碎片。</div><div class="steps">一枚紫晶，两颗子弹同一步到达 → 同时击中并统计新生目标 <a class="evidence" href="reference/acceptance.test.mjs">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F06"><button aria-label="F06 是" aria-pressed="false">是</button><button aria-label="F06 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F07" data-cat="功能"><div class="id">F07<span>功能 · R5 R6</span></div><div class="detail"><div class="test">紫晶不分裂，装甲被清除。本波不会触发第二次，下波恢复充能。</div><div class="steps">新波次，放入紫晶和装甲 → 用脉冲清除后尝试再次使用，再进入下一波 <a class="evidence" href="reference/orbit.test.mjs">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F07"><button aria-label="F07 是" aria-pressed="false">是</button><button aria-label="F07 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F08" data-cat="功能"><div class="id">F08<span>功能 · R3</span></div><div class="detail"><div class="test">仅损失一盾，连击清零，撞击本身不给分。</div><div class="steps">已有连续清除的对局 → 让一个存活目标越过护盾线 <a class="evidence" href="reference/orbit.test.mjs">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F08"><button aria-label="F08 是" aria-pressed="false">是</button><button aria-label="F08 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F09" data-cat="功能"><div class="id">F09<span>功能 · R8</span></div><div class="detail"><div class="test">暂停期间计时与分数冻结，恢复后不会补算暂停时长，失焦时出现暂停层。</div><div class="steps">游戏运行中 → P 或暂停按钮中断，等待再恢复。再执行切出窗口 <a class="evidence" href="reference/input.mjs">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F09"><button aria-label="F09 是" aria-pressed="false">是</button><button aria-label="F09 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F10" data-cat="功能"><div class="id">F10<span>功能 · R4</span></div><div class="detail"><div class="test">失败页写明 Planet lost、分数与清除数。新局四盾、零分、脉冲可用。</div><div class="steps">触摸设备中护盾已耗尽 → 点 Fly again，再暂停并返回标题页 <a class="evidence" href="evidence/phone-loss.jpg">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F10"><button aria-label="F10 是" aria-pressed="false">是</button><button aria-label="F10 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F11" data-cat="功能"><div class="id">F11<span>功能 · R4</span></div><div class="detail"><div class="test">最高分保留。若浏览器禁止存储则仅要求当前会话可重开。</div><div class="steps">允许本地存储且结束过正分对局 → 回到标题，重新载入相同地址 <a class="evidence" href="evidence/browser.json">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F11"><button aria-label="F11 是" aria-pressed="false">是</button><button aria-label="F11 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F12" data-cat="功能"><div class="id">F12<span>功能 · R8</span></div><div class="detail"><div class="test">初始 aria-pressed 为 false，开启为 true，关闭恢复 false。所有音效由本地程序生成。</div><div class="steps">无声音的新加载页面 → 按 M 开启再点击声音按钮关闭 <a class="evidence" href="reference/input.mjs">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F12"><button aria-label="F12 是" aria-pressed="false">是</button><button aria-label="F12 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="F13" data-cat="功能"><div class="id">F13<span>功能 · R9</span></div><div class="detail"><div class="test">能进入对局和重开，页面无外部请求。Node 24 构建无需安装依赖，产物与随附 HTML 一致。</div><div class="steps">解压到新目录，关闭网络 → 打开单文件，再按说明从六个源码文件重建 <a class="evidence" href="evidence/browser.json">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="F13"><button aria-label="F13 是" aria-pressed="false">是</button><button aria-label="F13 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="Q01" data-cat="定量"><div class="id">Q01<span>定量 · R3 R9</span></div><div class="detail"><div class="test">三波依次 11、15、19 行，合计 45 个母体。第一波第 55 步首次生成，波内 tick 为 54。</div><div class="steps">读取三波时序 → 运行 A01 并核对到达表 <a class="evidence" href="inputs/arrivals.csv">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="Q01"><button aria-label="Q01 是" aria-pressed="false">是</button><button aria-label="Q01 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="Q02" data-cat="定量"><div class="id">Q02<span>定量 · R2 R3</span></div><div class="detail"><div class="test">第 1、12、23、34 步发射。键盘每步角速率为 0.072，指针每步最多 0.1152 弧度。</div><div class="steps">新局连续发射 34 步 → 比对触发时间及角速度上限 <a class="evidence" href="reference/acceptance.test.mjs">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="Q02"><button aria-label="Q02 是" aria-pressed="false">是</button><button aria-label="Q02 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="Q03" data-cat="定量"><div class="id">Q03<span>定量 · R3</span></div><div class="detail"><div class="test">前 5 个各 100 分，第 6 至 10 个各 200 分，第 11 个 300 分，共 1800 分。</div><div class="steps">初始零连击，逐个清除 11 个褐岩 → 运行 A06 <a class="evidence" href="reference/acceptance.test.mjs">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="Q03"><button aria-label="Q03 是" aria-pressed="false">是</button><button aria-label="Q03 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="Q04" data-cat="定量"><div class="id">Q04<span>定量 · R4 R9</span></div><div class="detail"><div class="test">第 403、448、499、637 步各掉一盾。第 637 步进入 lost，零分、零清除。</div><div class="steps">新局全程静置 → 运行 replay.mjs 的 idle 回放 <a class="evidence" href="evidence/replay.json">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="Q04"><button aria-label="Q04 是" aria-pressed="false">是</button><button aria-label="Q04 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="Q05" data-cat="定量"><div class="id">Q05<span>定量 · R3 R9</span></div><div class="detail"><div class="test">第 868、2010 步清完前两波，分别累计 2025、9300 分。每次过渡均为 102 步。</div><div class="steps">无脉冲瞄准回放 → 检查过渡步数和分数 <a class="evidence" href="evidence/ui-replay.json">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="Q05"><button aria-label="Q05 是" aria-pressed="false">是</button><button aria-label="Q05 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="Q06" data-cat="定量"><div class="id">Q06<span>定量 · R4 R5 R9</span></div><div class="detail"><div class="test">第 3148 步获胜，4 盾、18000 分。清除 61 个目标，含 8 枚紫晶分出的 16 个碎片。</div><div class="steps">按 spec.md 的瞄准策略开局 → 核对回放终态和浏览器结算画面 <a class="evidence" href="evidence/replay.json">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="Q06"><button aria-label="Q06 是" aria-pressed="false">是</button><button aria-label="Q06 否" class="no" aria-pressed="false">否</button></div></article>
+<article id="Q07" data-cat="定量"><div class="id">Q07<span>定量 · R4 R9</span></div><div class="detail"><div class="test">界面显示 Orbit secured!、18,000 points、61 targets cleared，与回放数值一致。</div><div class="steps">同一全程输入以浏览器回放 → 比较第 3148 步的界面和逻辑结果 <a class="evidence" href="evidence/desktop-win.jpg">复核材料 ↗</a></div></div><div class="opts" role="group" aria-label="Q07"><button aria-label="Q07 是" aria-pressed="false">是</button><button aria-label="Q07 否" class="no" aria-pressed="false">否</button></div></article></div>
+<div class="row"><button class="primary" id="save">导出全部评审结果 ↓</button><a href="#review">返回验收记录</a></div>
+</section>
+</main>
+<footer><span>Cinderfruit · Jarvis Data Desk · AI 工作室</span><a href="SHA256SUMS.txt">SHA-256 文件清单</a></footer>
+<script>
+'use strict'
+const all=[...document.querySelectorAll('article')], tabs=[...document.querySelectorAll('[data-group]')]
+const output=document.getElementById('counts')
+let filter='全部'
+function selected(row) {return row.querySelector('[aria-pressed="true"]')?.textContent??null}
+function update(){
+  let yes=0,no=0
+  for(const row of all){
+    const answer=selected(row)
+    if(answer==='是')yes++
+    if(answer==='否')no++
+    row.hidden=filter==='待核'?!!answer:filter!=='全部'&&filter!==row.dataset.cat
+  }
+  const n=all.length-yes-no
+  output.textContent='是 '+yes+'　否 '+no+'　待核 '+n+' / '+all.length
+  document.getElementById('meter').value=yes+no
+}
+for(const tab of tabs)tab.onclick=()=>{
+  filter=tab.dataset.group
+  tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===tab)))
+  update()
+}
+for(const row of all){
+  const choices=[...row.querySelectorAll('button')]
+  for(const button of choices)button.onclick=()=>{
+    const clear=selected(row)===button.textContent
+    choices.forEach(b=>b.setAttribute('aria-pressed',String(!clear&&button===b)))
+    update()
+  }
+}
+document.getElementById('save').onclick=()=>{
+  const results=all.map(row=>({id:row.id,category:row.dataset.cat,criterion:row.querySelector('.test').textContent,result:selected(row)}))
+  const blob=new Blob([JSON.stringify({task:'01226',release:'1.0',results},null,2)],{type:'application/json'})
+  const link=document.createElement('a')
+  link.href=URL.createObjectURL(blob)
+  link.download='Cinderfruit-01226-review.json'
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(link.href),2000)
+}
+update()
+</script>
+</body></html>

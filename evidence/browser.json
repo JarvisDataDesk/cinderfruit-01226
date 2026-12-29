@@ -1,0 +1,54 @@
+{
+  "browser": "Chrome 159.0.8154.112",
+  "mode": "headless, offline, file URL, controlled clock",
+  "runs": [
+    {
+      "viewport": {
+        "width": 1240,
+        "height": 764
+      },
+      "devicePixelRatio": 1,
+      "controls": "keyboard and mouse",
+      "checks": [
+        "title, instructions and four-shield start",
+        "pointer hold hits first target for 100, keyboard turn",
+        "pulse consumed and locked",
+        "pause, no change during wait, resume",
+        "loss, replay resets score/shields/pulse, back to title",
+        "local best persists through reload"
+      ],
+      "externalRequests": 0,
+      "errors": 0,
+      "clearancePx": {
+        "top": 20.48,
+        "bottom": 29.48,
+        "left": 333.98,
+        "right": 333.98
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "controls": "touch",
+      "checks": [
+        "title, instructions and four-shield start",
+        "touch start, drag-up hit for 100, drag-right, release",
+        "pulse consumed and locked",
+        "pause, no change during wait, resume",
+        "loss, replay resets score/shields/pulse, back to title",
+        "local best persists through reload"
+      ],
+      "externalRequests": 0,
+      "errors": 0,
+      "clearancePx": {
+        "top": 140.62,
+        "bottom": 155.62,
+        "left": 13.62,
+        "right": 13.62
+      }
+    }
+  ]
+}

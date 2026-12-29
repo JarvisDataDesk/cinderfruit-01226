@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1935">
+<meta name="description" content="Patrol a tiny citrus planet through three meteor showers. An original arcade game for desktop and touch screens.">
+<title>Cinderfruit — Orbit Patrol</title><style>/* style */</style></head>
+<body>
+<main id="world" class="home">
+<canvas id="sky" role="img" aria-label="An orange planet, your patrol ship and an incoming shower of space rocks."></canvas>
+<header class="bar">
+  <div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="21" cy="24" r="13" fill="#ff9a31"/><ellipse cx="22" cy="24" rx="22" ry="6" transform="rotate(-31 22 24)" fill="none" stroke="#fff2cf" stroke-width="2.1"/><path d="M17 11Q16 0 31 2Q29 12 17 11Z" fill="#79dec5"/></svg><span>Orbit Patrol</span></div>
+  <div class="controls">
+    <button id="audio" aria-label="Sound effects" aria-pressed="false" title="Sound effects (M)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3Z"/><path class="off" d="m16 9 5 6m0-6-5 6"/><path class="on" d="M15 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
+    <button id="info" aria-label="How to play" title="How to play">?</button>
+    <button id="pause" aria-label="Pause game" title="Pause game (P)" hidden><svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></svg></button>
+  </div>
+</header>
+<div id="splash">
+  <h1 aria-label="Cinderfruit"><span>Cinder</span><span>fruit<span class="period">.</span></span></h1>
+  <p>Defend a tiny citrus planet through three meteor showers.</p>
+  <button id="begin" class="cta">Start patrol <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3 21 12 5 21Z"/></svg></button>
+  <div class="how"><span class="wide">Move to aim · Hold to fire · E for pulse</span><span class="narrow">Touch and drag to aim &amp; fire</span></div>
+</div>
+<div id="stats" hidden>
+  <div class="score"><span>Score</span><strong id="score">000000</strong><small id="streak"></small></div>
+  <div class="wave"><span id="wave">Wave 01 / 03</span><div id="progress"><div></div></div></div>
+  <div class="shield"><span>Shields</span><div id="shields" role="img" aria-label="Four shields"><i></i><i></i><i></i><i></i></div></div>
+</div>
+<div id="deck" hidden>
+  <div class="wide caption">Aim &nbsp; <kbd>←</kbd> <kbd>→</kbd> &nbsp; or move</div>
+  <button id="pulse"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="4"/><circle cx="13" cy="13" r="9"/></svg><span id="pulse-text">Pulse</span><kbd class="wide">E</kbd></button>
+  <div class="wide caption">Fire &nbsp; <kbd>Space</kbd> &nbsp; or hold</div>
+  <div class="narrow caption">Drag to aim &amp; fire</div>
+</div>
+<div id="between" hidden role="status"></div>
+<div id="end" hidden><div class="card">
+  <div class="tiny" id="end-kicker"></div><h2 id="end-title"></h2><p id="summary"></p>
+  <button class="cta" id="again">Fly again</button><button class="link" id="home">Back to title</button>
+</div></div>
+<div class="bottom"><span>Jarvis Data Desk &nbsp; / &nbsp; AI studio</span><span id="best"></span></div>
+</main>
+<dialog id="guide" aria-labelledby="guide-title">
+  <div class="tiny">Field guide</div><h2 id="guide-title">How to play</h2>
+  <p>Move the pointer to steer around the planet. Hold to shoot. On touchscreens, press and drag to do both.</p>
+  <p>Keyboard pilots can turn with <b>← →</b> or <b>A D</b>, fire with <b>Space</b>, use a pulse with <b>E</b> and pause with <b>P</b>.</p>
+  <ul>
+    <li><i></i>Brown rocks break in one hit.</li>
+    <li><i></i>Blue armour takes two hits.</li>
+    <li><i></i>Violet prisms split into two shards.</li>
+  </ul>
+  <p>Pulse once per wave to clear nearby rocks without splitting them. Each impact costs one shield and breaks your streak. Protect the planet through all three waves to win.</p>
+  <button class="cta" id="dismiss">Got it</button>
+</dialog>
+<script>/* code */</script>
+</body></html>

@@ -1,0 +1,25 @@
+v24.24.0
+node --test --test-reporter=spec orbit.test.mjs acceptance.test.mjs
+✔ A01 | All supplied rows agree with the wave clock and the spawn geometry (2.8327ms)
+✔ A02 | A blue armoured rock requires two hits, with one score award (0.2347ms)
+✔ A03 | Twin bullet contact with one prism yields just one pair of shards (0.1319ms)
+✔ A04 | Pulse breaks a prism intact and cannot be spent twice in the same wave (0.1745ms)
+✔ A05 | Continuous fire emits one shot every eleven steps (0.3965ms)
+✔ A06 | The sixth and eleventh breaks receive the next multiplier (0.1685ms)
+✔ A07 | Pointer turning is capped and keyboard input takes priority (0.0838ms)
+✔ A08 | Starting a fresh patrol discards prior state, queue and cooldown (0.647ms)
+Idle 637 ticks. Aimed 3148 ticks, 61 cleared, 18000 points.
+✔ all 45 original arrivals are timed, numbered and deterministic (1.6248ms)
+✔ idle loses, complete aimed run is repeatable with no shields lost (9.3268ms)
+✔ one pulse per wave passes through a prism and steel without spawning children (0.186ms)
+✔ impact resets multiplier, and the ship turns the short way through zero (0.1243ms)
+✔ a rock is scored only once even with two simultaneous impacts (0.0917ms)
+✔ paused and terminal states ignore controls and clock ticks (0.6713ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 81.8102

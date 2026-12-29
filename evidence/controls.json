@@ -1,0 +1,36 @@
+{
+  "browser": "Chrome 159.0.8154.112",
+  "mode": "offline with real clock",
+  "results": [
+    {
+      "storage": "normal",
+      "soundButtonStates": [
+        "false",
+        "true",
+        "false"
+      ],
+      "helpInPlay": "paused",
+      "escape": "resumes",
+      "simulatedBlur": "paused",
+      "space": "first rock 100 pts",
+      "afterLoss": "restarted with 4 shields, zero score",
+      "errors": 0,
+      "externalRequests": 0
+    },
+    {
+      "storage": "simulated SecurityError",
+      "soundButtonStates": [
+        "false",
+        "true",
+        "false"
+      ],
+      "helpInPlay": "paused",
+      "escape": "resumes",
+      "simulatedBlur": "paused",
+      "space": "first rock 100 pts",
+      "afterLoss": "restarted with 4 shields, zero score",
+      "errors": 0,
+      "externalRequests": 0
+    }
+  ]
+}

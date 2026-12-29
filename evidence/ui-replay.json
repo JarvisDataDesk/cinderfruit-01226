@@ -1,0 +1,73 @@
+{
+  "browser": "Chrome 159.0.8154.112",
+  "viewport": "1240x764",
+  "method": "Offline packaged HTML. Fixed requestAnimationFrame timestamps. Synthetic pointermove and Space events from the reference aiming policy. No game-state writes.",
+  "errors": 0,
+  "externalRequests": 0,
+  "evidence": [
+    {
+      "step": 868,
+      "score": "002025",
+      "wave": "Wave 01 / 03",
+      "shields": "4 shields remaining",
+      "title": "",
+      "result": ""
+    },
+    {
+      "step": 970,
+      "score": "002025",
+      "wave": "Wave 02 / 03",
+      "shields": "4 shields remaining",
+      "title": "",
+      "result": ""
+    },
+    {
+      "step": 1134,
+      "score": "002700",
+      "wave": "Wave 02 / 03",
+      "shields": "4 shields remaining",
+      "title": "",
+      "result": ""
+    },
+    {
+      "step": 1460,
+      "score": "005100",
+      "wave": "Wave 02 / 03",
+      "shields": "4 shields remaining",
+      "title": "",
+      "result": ""
+    },
+    {
+      "step": 2010,
+      "score": "009300",
+      "wave": "Wave 02 / 03",
+      "shields": "4 shields remaining",
+      "title": "",
+      "result": ""
+    },
+    {
+      "step": 2112,
+      "score": "009300",
+      "wave": "Wave 03 / 03",
+      "shields": "4 shields remaining",
+      "title": "",
+      "result": ""
+    },
+    {
+      "step": 2500,
+      "score": "012150",
+      "wave": "Wave 03 / 03",
+      "shields": "4 shields remaining",
+      "title": "",
+      "result": ""
+    },
+    {
+      "step": 3148,
+      "score": "018000",
+      "wave": "Wave 03 / 03",
+      "shields": "4 shields remaining",
+      "title": "Orbit secured!",
+      "result": "18,000 points · 61 targets cleared"
+    }
+  ]
+}

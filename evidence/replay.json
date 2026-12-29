@@ -1,0 +1,67 @@
+{
+  "rateHz": 60,
+  "loss": {
+    "name": "idle",
+    "phase": "lost",
+    "steps": 637,
+    "points": 0,
+    "hull": 0,
+    "cleared": 0,
+    "shots": 0,
+    "breaks": {
+      "basalt": 0,
+      "steel": 0,
+      "prism": 0,
+      "chip": 0
+    },
+    "impacts": [
+      403,
+      448,
+      499,
+      637
+    ],
+    "marks": []
+  },
+  "win": {
+    "name": "aimed",
+    "phase": "won",
+    "steps": 3148,
+    "points": 18000,
+    "hull": 4,
+    "cleared": 61,
+    "shots": 130,
+    "breaks": {
+      "basalt": 28,
+      "steel": 9,
+      "prism": 8,
+      "chip": 16
+    },
+    "impacts": [],
+    "marks": [
+      [
+        868,
+        "clear",
+        1,
+        11,
+        2025
+      ],
+      [
+        970,
+        "ready",
+        2
+      ],
+      [
+        2010,
+        "clear",
+        2,
+        34,
+        9300
+      ],
+      [
+        2112,
+        "ready",
+        3
+      ]
+    ]
+  }
+}
